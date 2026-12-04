@@ -28,7 +28,7 @@
 
         <div class="header-tools">
             <button class="icon-btn" type="button" data-theme-toggle aria-label="Alternar modo claro/escuro" aria-pressed="false"></button>
-            <a class="login-link" href="login.html">Entrar</a>
+            <a id="login-btn" class="login-link" href="login.html">Entrar</a>
         </div>
     </header>
 
@@ -268,5 +268,22 @@
             <p class="legal">Porsche e GT3 RS são marcas de seus respectivos titulares. Uso educacional, sem fins comerciais.</p>
         </div>
     </footer>
+    <script>
+        // Recupera o nome do usuário do localStorage
+        const nomeUsuario = localStorage.getItem('nomeUsuario');
+    
+        // Captura o elemento <a> com a classe "login-link"
+        const loginLink = document.getElementById('login-btn');
+    
+        // Altera o texto do link para o nome do usuário, se disponível
+        
+        if (nomeUsuario) {
+
+            loginLink.textContent= nomeUsuario
+        } else {
+            loginLink.textContent= 'Entrar'
+        }
+        
+    </script>
 </body>
 </html>

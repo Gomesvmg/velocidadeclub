@@ -53,7 +53,7 @@ function buildPanel() {
     fab.setAttribute('aria-label', 'Abrir opções de acessibilidade');
     fab.setAttribute('aria-expanded', 'false');
     fab.setAttribute('aria-controls', 'a11y-panel');
-    fab.textContent = '♿';
+    fab.textContent = 'A';
 
     const panel = document.createElement('div');
     panel.id = 'a11y-panel'; panel.className = 'a11y-panel'; panel.hidden = true;
