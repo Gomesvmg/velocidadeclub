@@ -1,71 +1,272 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Velocidade Club</title>
-    <link rel="shortcut icon" href="./images/logo-vm.svg" type="image/x-icon">
+    <meta name="description" content="velocity.club: o Porsche 911 GT3 RS em detalhes, com modelos, corrida, tecnologia e contato.">
+    <title>velocity.club | Porsche GT3 RS</title>
+    <link rel="icon" href="./images/logo-vm.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
     <header class="header">
         <button class="menu-button" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-navigation">
-            <span></span>
-            <span></span>
-            <span></span>
+            <span></span><span></span><span></span>
         </button>
 
-        <a href="#" class="logo">velocity.club</a>
+        <a href="#inicio" class="logo">velocity.club</a>
 
-        <nav class="navigation" id="primary-navigation">
-            <a href="#">Models</a>
-            <a href="#">Racing</a>
-            <a href="#">Features</a>
+        <nav class="navigation" id="primary-navigation" aria-label="Principal">
+            <a href="#galeria">Galeria</a>
+            <a href="#explorar">Explorar</a>
+            <a href="#entenda">Entenda</a>
+            <a href="#contato">Contato</a>
         </nav>
+
+        <div class="header-tools">
+            <button class="icon-btn" type="button" data-theme-toggle aria-label="Alternar modo claro/escuro" aria-pressed="false"></button>
+            <a class="login-link" href="login.html">Entrar</a>
+        </div>
     </header>
-    <main>
-        <section class="Hero">
-            <img class="imgHero" src="./images/gt3-red-side.jpg" alt="Carro Porsche GT3 RS">
+
+    <main id="conteudo">
+        <section class="Hero" id="inicio" aria-label="Apresentação">
+            <img class="imgHero" src="./images/gt3-red-side.jpg" alt="Porsche 911 GT3 RS laranja, vista lateral, com pinças de freio amarelas e rodas pretas">
+            <div class="hero_shade" aria-hidden="true"></div>
 
             <div class="hero_stats">
                 <div class="stat">
-                    <h3>525cv</h3>
-                    <p>Power</p>
+                    <h2>500 cv</h2>
+                    <p>Potência</p>
                 </div>
                 <div class="stat">
-                    <h3>296 km/h</h3>
-                    <p>Speed</p>
+                    <h2>310 km/h</h2>
+                    <p>Velocidade máxima</p>
                 </div>
-
             </div>
-            
         </section>
-        <div class="divCards">
-            <div class="cards-container">
-                <article class="card">
-                    <span class="card-label">Motorização</span>
-                    <h2 class="card-title">4.0L Flat-6</h2>
-                    <p class="card-text">Boxer de 6 cilindros aspirado com 500 cv e giro máximo de 8.800 rpm.</p>
-                </article>
-                <article class="card">
-                    <span class="card-label">Desempenho</span>
-                    <h2 class="card-title">3,3 s (0–100)</h2>
-                    <p class="card-text">Arrancada explosiva com velocidade máxima de 310 km/h em pista.</p>
-                </article>
-                <article class="card">
-                    <span class="card-label">Transmissão</span>
-                    <h2 class="card-title">PDK 7 Marchas</h2>
-                    <p class="card-text">Câmbio de dupla embreagem calibrado para trocas ultrarrápidas.</p>
-                </article>
-                <article class="card">
-                    <span class="card-label">Construção</span>
-                    <h2 class="card-title">Foco em Pista</h2>
-                    <p class="card-text">Teto em magnésio, peças em carbono e aerofólio de alto downforce.</p>
-                </article>
+
+        <div class="divCards" aria-labelledby="titulo-specs">
+            <div class="section-inner">
+                <h2 id="titulo-specs" class="sr-only">Especificações principais</h2>
+                <div class="cards-container">
+                    <article class="card">
+                        <span class="card-label">Motorização</span>
+                        <h3 class="card-title">4.0L Flat-6</h3>
+                        <p class="card-text">Boxer de 6 cilindros aspirado com 500 cv e giro máximo de 8.800 rpm.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-label">Desempenho</span>
+                        <h3 class="card-title">3,3 s (0–100)</h3>
+                        <p class="card-text">Arrancada explosiva com velocidade máxima de 310 km/h em pista.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-label">Transmissão</span>
+                        <h3 class="card-title">PDK 7 Marchas</h3>
+                        <p class="card-text">Câmbio de dupla embreagem calibrado para trocas ultrarrápidas.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-label">Construção</span>
+                        <h3 class="card-title">Foco em Pista</h3>
+                        <p class="card-text">Teto em magnésio, peças em carbono e aerofólio de alto downforce.</p>
+                    </article>
+                </div>
             </div>
         </div>
-        <img class="img2nd" src="./images/gt3-red-back.jpg" alt="Carro de costas">
+
+        <!-- CARROSSEL -->
+        <section class="section" id="galeria" aria-labelledby="titulo-galeria">
+            <div class="section-inner">
+                <p class="eyebrow">Galeria</p>
+                <h2 id="titulo-galeria" class="section-title">Cada ângulo conta uma história</h2>
+
+                <div class="carousel" role="region" aria-roledescription="carrossel" aria-label="Galeria do GT3 RS">
+                    <div class="carousel-viewport">
+                        <ul class="carousel-track">
+                            <li class="slide is-active" role="group" aria-roledescription="slide" aria-label="1 de 4">
+                                <img src="./images/gt3-red-side.jpg" alt="GT3 RS visto de lado, com a inscrição GT3 RS na lateral" loading="lazy">
+                                <p class="slide-caption">Perfil: silhueta baixa e rodas de centro travado.</p>
+                            </li>
+                            <li class="slide" role="group" aria-roledescription="slide" aria-label="2 de 4">
+                                <img src="./images/gt3-red-back.jpg" alt="Traseira do GT3 RS com o grande aerofólio e escapamento duplo" loading="lazy">
+                                <p class="slide-caption">Traseira: aerofólio fixo e escape central.</p>
+                            </li>
+                            <li class="slide" role="group" aria-roledescription="slide" aria-label="3 de 4">
+                                <img class="crop-brake" src="./images/gt3-red-side.jpg" alt="Detalhe da roda traseira preta com pinça de freio amarela" loading="lazy">
+                                <p class="slide-caption">Freios: discos cerâmicos e pinças amarelas.</p>
+                            </li>
+                            <li class="slide" role="group" aria-roledescription="slide" aria-label="4 de 4">
+                                <img class="crop-wing" src="./images/gt3-red-back.jpg" alt="Detalhe do aerofólio traseiro vermelho do GT3 RS" loading="lazy">
+                                <p class="slide-caption">Aerodinâmica: downforce para curvas rápidas.</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="carousel-controls">
+                        <button type="button" class="btn btn-ghost" data-car="prev" aria-label="Slide anterior">&#8592;</button>
+                        <div class="dots" role="group" aria-label="Escolher slide"></div>
+                        <button type="button" class="btn btn-ghost" data-car="next" aria-label="Próximo slide">&#8594;</button>
+                        <button type="button" class="btn btn-ghost" data-car="play" aria-pressed="false">Pausar</button>
+                    </div>
+                    <p class="sr-only" aria-live="polite" id="car-status"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABAS DE PESQUISA -->
+        <section class="section alt" id="explorar" aria-labelledby="titulo-explorar">
+            <div class="section-inner">
+                <p class="eyebrow">Explorar</p>
+                <h2 id="titulo-explorar" class="section-title">Pesquise modelos, corrida e tecnologia</h2>
+
+                <div class="search-bar">
+                    <label for="busca">Buscar</label>
+                    <input type="search" id="busca" placeholder="Ex.: freio, flat-6, GT3 R" autocomplete="off">
+                </div>
+
+                <div class="tabs" role="tablist" aria-label="Categorias">
+                    <button role="tab" id="tab-todos" aria-selected="true" aria-controls="resultados" data-cat="todos" type="button">Todos</button>
+                    <button role="tab" id="tab-models" aria-selected="false" aria-controls="resultados" data-cat="models" type="button" tabindex="-1">Models</button>
+                    <button role="tab" id="tab-racing" aria-selected="false" aria-controls="resultados" data-cat="racing" type="button" tabindex="-1">Racing</button>
+                    <button role="tab" id="tab-features" aria-selected="false" aria-controls="resultados" data-cat="features" type="button" tabindex="-1">Features</button>
+                </div>
+
+                <p class="results-count" id="contagem" aria-live="polite"></p>
+
+                <div class="results" id="resultados" role="tabpanel" aria-labelledby="tab-todos">
+                    <article class="card" data-cat="models" data-kw="911 gt3 rs 991 flat-6 500 cv pdk">
+                        <span class="card-label">Models</span>
+                        <h3 class="card-title">911 GT3 RS (991)</h3>
+                        <p class="card-text">O modelo da galeria: 4.0 aspirado, 500 cv e câmbio PDK de 7 marchas.</p>
+                    </article>
+                    <article class="card" data-cat="models" data-kw="911 gt3 992 aspirado">
+                        <span class="card-label">Models</span>
+                        <h3 class="card-title">911 GT3</h3>
+                        <p class="card-text">A versão mais equilibrada entre uso diário e pista, com motor aspirado de alta rotação.</p>
+                    </article>
+                    <article class="card" data-cat="models" data-kw="911 gt2 rs turbo 700 cv">
+                        <span class="card-label">Models</span>
+                        <h3 class="card-title">911 GT2 RS</h3>
+                        <p class="card-text">Variante turbo e tração traseira, a mais potente da família 911 de sua geração.</p>
+                    </article>
+                    <article class="card" data-cat="racing" data-kw="gt3 r corrida pista endurance">
+                        <span class="card-label">Racing</span>
+                        <h3 class="card-title">911 GT3 R</h3>
+                        <p class="card-text">Versão de competição para campeonatos de GT, derivada do GT3 de rua.</p>
+                    </article>
+                    <article class="card" data-cat="racing" data-kw="pneus michelin pilot sport cup slick track day">
+                        <span class="card-label">Racing</span>
+                        <h3 class="card-title">Pneus Pilot Sport Cup</h3>
+                        <p class="card-text">Os pneus da foto são de uso esportivo, pensados para aderência em pista.</p>
+                    </article>
+                    <article class="card" data-cat="features" data-kw="freio cerâmico pccb pinça amarela disco">
+                        <span class="card-label">Features</span>
+                        <h3 class="card-title">Freios cerâmicos</h3>
+                        <p class="card-text">Discos cerâmicos e pinças amarelas resistem a frenagens repetidas sem perder eficiência.</p>
+                    </article>
+                    <article class="card" data-cat="features" data-kw="aerofólio downforce asa aerodinâmica">
+                        <span class="card-label">Features</span>
+                        <h3 class="card-title">Aerofólio traseiro</h3>
+                        <p class="card-text">Gera downforce e mantém o carro estável em alta velocidade.</p>
+                    </article>
+                    <article class="card" data-cat="features" data-kw="magnésio carbono leve teto">
+                        <span class="card-label">Features</span>
+                        <h3 class="card-title">Materiais leves</h3>
+                        <p class="card-text">Teto em magnésio e peças de carbono reduzem o peso total.</p>
+                    </article>
+                </div>
+                <p class="empty" id="vazio" hidden>Nenhum resultado encontrado. Tente outra palavra ou categoria.</p>
+            </div>
+        </section>
+
+        <!-- CARTÕES EXPLICATIVOS -->
+        <section class="section" id="entenda" aria-labelledby="titulo-entenda">
+            <div class="section-inner">
+                <p class="eyebrow">Entenda</p>
+                <h2 id="titulo-entenda" class="section-title">O que significam os números?</h2>
+                <div class="explain-grid">
+                    <article class="card explain">
+                        <h3 class="card-title">cv</h3>
+                        <button type="button" class="btn btn-ghost" aria-expanded="false" aria-controls="exp1">Ver explicação</button>
+                        <p id="exp1" class="card-text" hidden>Cavalo-vapor é uma unidade de potência. Quanto maior, mais trabalho o motor realiza por segundo.</p>
+                    </article>
+                    <article class="card explain">
+                        <h3 class="card-title">0–100 km/h</h3>
+                        <button type="button" class="btn btn-ghost" aria-expanded="false" aria-controls="exp2">Ver explicação</button>
+                        <p id="exp2" class="card-text" hidden>Tempo que o carro leva para sair do repouso e chegar a 100 km/h. É a medida clássica de aceleração.</p>
+                    </article>
+                    <article class="card explain">
+                        <h3 class="card-title">rpm</h3>
+                        <button type="button" class="btn btn-ghost" aria-expanded="false" aria-controls="exp3">Ver explicação</button>
+                        <p id="exp3" class="card-text" hidden>Rotações por minuto do motor. Um limite de 8.800 rpm significa que o motor gira até 8.800 vezes por minuto.</p>
+                    </article>
+                    <article class="card explain">
+                        <h3 class="card-title">Downforce</h3>
+                        <button type="button" class="btn btn-ghost" aria-expanded="false" aria-controls="exp4">Ver explicação</button>
+                        <p id="exp4" class="card-text" hidden>Força aerodinâmica que empurra o carro contra o chão, aumentando a aderência nas curvas.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section class="section alt" id="contato" aria-labelledby="titulo-contato">
+            <div class="section-inner narrow">
+                <p class="eyebrow">Contato</p>
+                <h2 id="titulo-contato" class="section-title">Fale com o clube</h2>
+                <form id="form-contato" novalidate>
+                    <div class="field">
+                        <label for="nome">Nome <span aria-hidden="true">*</span></label>
+                        <input id="nome" name="nome" type="text" autocomplete="name" required aria-describedby="erro-nome">
+                        <p class="error" id="erro-nome" role="alert"></p>
+                    </div>
+                    <div class="field">
+                        <label for="email">E-mail <span aria-hidden="true">*</span></label>
+                        <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="erro-email">
+                        <p class="error" id="erro-email" role="alert"></p>
+                    </div>
+                    <div class="field">
+                        <label for="assunto">Assunto</label>
+                        <select id="assunto" name="assunto">
+                            <option>Dúvida</option>
+                            <option>Sugestão</option>
+                            <option>Parceria</option>
+                            <option>Outro</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="mensagem">Mensagem <span aria-hidden="true">*</span></label>
+                        <textarea id="mensagem" name="mensagem" rows="5" required aria-describedby="erro-mensagem"></textarea>
+                        <p class="error" id="erro-mensagem" role="alert"></p>
+                    </div>
+                    <div class="field check">
+                        <input id="aceite" name="aceite" type="checkbox" required aria-describedby="erro-aceite">
+                        <label for="aceite">Concordo em ser contactado por e-mail.</label>
+                        <p class="error" id="erro-aceite" role="alert"></p>
+                    </div>
+                    <button type="submit" class="btn">Enviar mensagem</button>
+                    <p class="success" id="sucesso" role="status" hidden></p>
+                </form>
+            </div>
+        </section>
     </main>
+
+    <footer class="footer">
+        <div class="section-inner footer-inner">
+            <div>
+                <a href="#inicio" class="logo-foot">velocity.club</a>
+                <p>Site acadêmico sobre o Porsche 911 GT3 RS. Projeto final de Desenvolvimento de Interfaces.</p>
+            </div>
+            <nav aria-label="Rodapé">
+                <a href="#galeria">Galeria</a>
+                <a href="#explorar">Explorar</a>
+                <a href="#contato">Contato</a>
+                <a href="login.html">Entrar</a>
+            </nav>
+            <p class="legal">Porsche e GT3 RS são marcas de seus respectivos titulares. Uso educacional, sem fins comerciais.</p>
+        </div>
+    </footer>
 </body>
 </html>
